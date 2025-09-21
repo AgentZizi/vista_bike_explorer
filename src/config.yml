@@ -1,0 +1,9 @@
+data:
+  - name: "Household"
+    path: "data/household_vista_2023_2024.csv"
+  - name: "Person"
+    path: "data/person_vista_2023_2024.csv"
+  - name: "Trips"
+    path: "data/trips_vista_2023_2024.csv"
+  - name: "Stops"
+    path: "data/stops_vista_2023_2024.csv"
